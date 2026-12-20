@@ -4,8 +4,6 @@ A business profile landing page for **UMKM Depot Air Embun Lawu Solo** (an MSME 
 
 **Live Demo:** [embunlawu.netlify.app](https://embunlawu.netlify.app)
 
----
-
 ## Key Features
 
 * **Business & Product Profile:** Detailed information on refillable drinking water services, hygiene standards, and Embun Lawu's product advantages.
