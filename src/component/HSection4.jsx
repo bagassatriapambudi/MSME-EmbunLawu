@@ -1,7 +1,7 @@
 import { Button, Col, Container, Image, Row } from "react-bootstrap";
-import Mineral from '../assets/mineral.svg'
-import RO from '../assets/ro.svg'
-import Egalon from '../assets/egalon.svg'
+import Mineral from '../assets/mineral.webp'
+import RO from '../assets/ro.webp'
+import Egalon from '../assets/egalon.webp'
 import FilteringP from "./FilteringP";
 
 export default function HSection4() {

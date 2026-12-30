@@ -1,7 +1,7 @@
 import { Col, Container, Image, Row } from 'react-bootstrap';
-import PP1 from "../assets/pprofile1.svg"
-import PP2 from "../assets/pprofile2.svg"
-import PP3 from "../assets/pprofile3.svg"
+import PP1 from "../assets/pprofile1.webp"
+import PP2 from "../assets/pprofile2.webp"
+import PP3 from "../assets/pprofile3.webp"
 
 export default function PSection2 (){
     return(
