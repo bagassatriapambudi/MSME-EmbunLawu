@@ -17,6 +17,7 @@ export default function App() {
         <NavBar/>
           <div style={{minHeight: '100vh'}}>
             <Routes>
+              <Route path='/' element={<Home/>} />
               <Route path='/home' element={<Home/>}/>
               <Route path='/profil' element={<Profil/>}/>
               <Route path='/faq' element={<Faq/>}/>
