@@ -1,6 +1,6 @@
 import { Button, Col, Container, Image, Row } from "react-bootstrap";
-import Head from "../assets/head.webp"
-import HeadM from "../assets/headm.webp"
+import Head from "../assets/head.svg"
+import HeadM from "../assets/headm.svg"
 import OrderM from "./OrderM";
 
 export default function HSection1 (){

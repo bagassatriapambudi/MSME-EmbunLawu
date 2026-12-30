@@ -1,10 +1,10 @@
 import { Button, Col, Container, Image, Row } from "react-bootstrap";
-import Wdrop from '../assets/Wdrop.webp'
-import Filter from '../assets/filter.webp'
-import Silika from '../assets/silika.webp'
-import Carbon from '../assets/carbon.webp'
-import Ultraviolet from '../assets/ultraviolet.webp'
-import MesinRO from '../assets/mesin-ro.webp'
+import Wdrop from '../assets/Wdrop.svg'
+import Filter from '../assets/filter.svg'
+import Silika from '../assets/silika.svg'
+import Carbon from '../assets/carbon.svg'
+import Ultraviolet from '../assets/ultraviolet.svg'
+import MesinRO from '../assets/mesin-ro.svg'
 import HSubSect from "./HSubSect"
 
 export default function HSection3 (){

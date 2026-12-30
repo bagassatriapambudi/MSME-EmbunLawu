@@ -1,7 +1,7 @@
 import { Card, Col, Container, Row, Image } from "react-bootstrap";
-import Filter from "../assets/filterchange.webp"
-import Gunung from "../assets/gunung.webp"
-import Sertifikat from "../assets/sertifikasi.webp"
+import Filter from "../assets/filterchange.svg"
+import Gunung from "../assets/gunung.svg"
+import Sertifikat from "../assets/sertifikasi.svg"
 import HSubCard from "./HSubCard";
 
 export default function HSection2 (){

@@ -1,6 +1,6 @@
 import { Col, Container, Image, Row } from 'react-bootstrap';
-import logoW from "../assets/LogoWhite.webp"
-import ProdukHead from '../assets/produkhead.webp';
+import logoW from "../assets/LogoWhite.svg"
+import ProdukHead from '../assets/produkhead.svg';
 
 export default function PSection1 (){
     return (
