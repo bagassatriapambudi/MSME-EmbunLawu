@@ -1,8 +1,8 @@
-import { useEffect, useState } from 'react';
+import { useState } from 'react';
 import { Image, ModalBody, ModalDialog } from 'react-bootstrap';
 import Button from 'react-bootstrap/Button';
 import Modal from 'react-bootstrap/Modal';
-import Tahap from "../assets/tahap-proses-filter.svg"
+import Tahap from "../assets/tahap-proses-filter.webp"
 
 export default function FilteringP(props){
     const { model1, model2 } = props
